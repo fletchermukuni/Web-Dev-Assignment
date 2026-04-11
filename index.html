@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<!-- ELEMENT: <html> represents the root of an HTML document -->
+<!-- ATTRIBUTE: lang="en" specifies the language is English -->
+<html lang="en">
+
+<head>
+    <!-- ELEMENT: <head> contains machine-readable information (metadata) -->
+
+    <!-- ELEMENT: <meta> represents metadata that cannot be represented by other HTML meta-related elements -->
+    <!-- ATTRIBUTE: charset="UTF-8" specifies the character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- ATTRIBUTES: name="viewport" and content="..." control layout on mobile browsers -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Farming and Incubator Business Portfolio">
+    <meta name="author" content="Farmer">
+
+    <!-- ELEMENT: <title> defines the document's title shown in the browser tab -->
+    <title>LEMU Poultry Farm</title>
+</head>
+
+<body>
+    <!-- ELEMENT: <body> represents the content of an HTML document -->
+
+    <!-- ============================================== -->
+    <!-- SECTION: HEADER & NAVIGATION -->
+    <!-- ============================================== -->
+
+    <!-- ELEMENT: <header> represents introductory content -->
+    <!-- ATTRIBUTE: id="top" provides a unique identifier to navigate back here -->
+    <header id="top">
+        <!-- ELEMENT: <h1> represents the highest level heading -->
+        <h1>Welcome to lemu poultry farms
+
+        </h1>
+
+        <!-- ELEMENT: <nav> represents a section with navigation links -->
+        <nav>
+            <!-- ELEMENT: <ul> represents an unordered list -->
+            <ul>
+                <!-- ELEMENT: <li> represents a list item -->
+                <!-- ELEMENT: <a> represents a hyperlink -->
+                <!-- ATTRIBUTE: href="#about" specifies the URL/ID target -->
+                <!-- ATTRIBUTE: title="..." provides extra information on hover -->
+                <li><a href="#about" title="Go to About Our Farm">About Us</a></li>
+                <li><a href="#operations" title="Go to Farming Operations">Operations</a></li>
+                <li><a href="#contact" title="Go to Contact section">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ELEMENT: <main> represents the dominant content of the body -->
+    <main>
+
+        <!-- ============================================== -->
+        <!-- SECTION: ABOUT US -->
+        <!-- ============================================== -->
+
+        <!-- ELEMENT: <section> represents a generic standalone section -->
+        <!-- ATTRIBUTE: class="intro-section" assigns a class for potential styling -->
+        <section id="about" class="intro-section">
+            <!-- ELEMENT: <h2> represents a second-level heading -->
+            <h2>About Our Farm</h2>
+
+            <!-- ELEMENT: <article> represents a self-contained composition -->
+            <article>
+                <!-- ELEMENT: <h3> represents a third-level heading -->
+                <h3>Quality Poultry and Incubation services</h3>
+
+                <!-- ELEMENT: <p> represents a paragraph -->
+                <!-- ELEMENT: <strong> indicates text with strong importance -->
+                <!-- ELEMENT: <em> indicates text with emphasized stress -->
+                <p>We are a dedicated local poultry farm focused on <strong>sustainable</strong> and <em>high-yield</em>
+                    egg incubation and incubaotor manufactoring. We specialize in manufactoring hight Quality
+                    incubators,we provide incubation services using state of the art Technology</p>
+
+
+                <!-- ELEMENT: <img> embeds an image into the document -->
+                <!-- ATTRIBUTE: src="..." specifies the image path -->
+                <!-- ATTRIBUTE: alt="..." provides alternative text for screen readers -->
+                <!-- ATTRIBUTES: width="300" height="400" define image dimensions -->
+                <img src="IMAGES/WhatsApp Image 2026-04-11 at 10.44.41.jpeg"
+                    alt="Grilled fish meal with fries and green beans" width="300" height="400">
+
+                <!-- ELEMENT: <blockquote> indicates extended quotation -->
+                <blockquote>
+                    "the farmer has to be an optimist or he wouldnt still be a farmer."
+
+
+                    <!-- ELEMENT: <cite> represents the title of a work or author -->
+                    <br>- <cite>wiil Rogers</cite>
+                </blockquote>
+            </article>
+        </section>
+
+        <!-- ELEMENT: <hr> represents a thematic break (horizontal rule) -->
+        <hr>
+
+        <!-- ============================================== -->
+        <!-- SECTION: FARMING OPERATIONS -->
+        <!-- ============================================== -->
+
+        <section id="operations" class="portfolio-section">
+            <h2>Our Operations</h2>
+
+            <article>
+                <h3>Agricultural Equipment Focus</h3>
+                <p>A closer look at the equipment that keeps our hatchery running safely and efficiently.</p>
+                <!-- ATTRIBUTES: target="_blank" opens link in new tab -->
+                <!-- ATTRIBUTES: rel="..." defines relationship between resource and document for security -->
+                <a href="https://www.lemupoultry" target="_blank" rel="noopener noreferrer">View Our Incubation
+                    Technology Specs</a>
+            </article>
+
+            <!-- ELEMENT: <br> produces a line break -->
+            <br>
+
+            <article>
+                <h3>Monthly Hatching Yield Data</h3>
+                <p>Consistent monitoring and optimal temperature control results in high hatch rates for our flock.</p>
+
+                <!-- ELEMENT: <table> represents data with more than one dimension -->
+                <!-- ATTRIBUTE: border="1" adds a simple line border -->
+                <!-- ATTRIBUTE: summary="..." gives an overview of the table -->
+                <table border="1" summary="A table showing quarterly hatching yields and success rates">
+                    <!-- ELEMENT: <caption> specifies the title of a table -->
+                    <caption>Quarterly Hatch Success Rates</caption>
+
+                    <!-- ELEMENT: <thead> defines a set of rows defining the head of columns -->
+                    <thead>
+                        <!-- ELEMENT: <tr> defines a row of cells -->
+                        <tr>
+                            <!-- ELEMENT: <th> defines a header cell -->
+                            <!-- ATTRIBUTE: scope="col" specifies header is for a column -->
+                            <th scope="col">Poultry Breed</th>
+                            <th scope="col">Hatch Rate (%)</th>
+                        </tr>
+                    </thead>
+
+                    <!-- ELEMENT: <tbody> encapsulates a set of table rows -->
+                    <tbody>
+                        <tr>
+                            <!-- ELEMENT: <td> defines a standard data cell -->
+                            <td>Rhode Island Red</td>
+                            <td>92%</td>
+                        </tr>
+                        <tr>
+                            <td>Plymouth Rock</td>
+                            <td>88%</td>
+                        </tr>
+                        <tr>
+                            <td>Leghorn</td>
+                            <td>95%</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- ELEMENT: <tfoot> encapsulates table rows indicating bottom summaries -->
+                    <tfoot>
+                        <tr>
+                            <!-- ATTRIBUTE: colspan="2" makes the cell span across 2 columns -->
+                            <td colspan="2">Averaging over 90% across all commercial breeds!</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- ============================================== -->
+        <!-- SECTION: CONTACT FORM -->
+        <!-- ============================================== -->
+
+        <section id="contact" class="form-section">
+            <h2>Contact The Hatchery</h2>
+            <p>Interested in placing an order for chicks or learning about our incubator leasing program? Submit the
+                form below:</p>
+
+            <!-- ELEMENT: <form> represents a document section for user input -->
+            <!-- ATTRIBUTE: action="..." defines where data is sent -->
+            <!-- ATTRIBUTE: method="get" defines HTTP method used to send data -->
+            <!-- ATTRIBUTE: enctype="..." specifies how data should be encoded -->
+            <form action="mailto:sales@greenvalleyfarm.example.com" method="get" enctype="text/plain">
+
+                <!-- ELEMENT: <fieldset> groups several controls within a form -->
+                <fieldset>
+                    <!-- ELEMENT: <legend> provides a caption for the fieldset -->
+                    <legend>Farmer / Buyer Details</legend>
+
+                    <!-- ELEMENT: <label> represents a caption for an item in a UI -->
+                    <!-- ATTRIBUTE: for="fname" binds label to input with id="fname" -->
+                    <label for="fname">Full Name / Farm Name:</label><br>
+
+                    <!-- ELEMENT: <input> is used to create interactive controls -->
+                    <!-- ATTRIBUTES: type="text" defines single-line text field -->
+                    <!-- ATTRIBUTES: name="..." submits data with this variable name -->
+                    <!-- ATTRIBUTES: placeholder="..." displays a hint to the user -->
+                    <!-- ATTRIBUTES: required makes the field mandatory before submission -->
+                    <input type="text" id="fname" name="fname" placeholder="John's Farm" required><br><br>
+
+                    <label for="email">Contact Email:</label><br>
+                    <!-- ATTRIBUTE: type="email" enforces email validation dynamically -->
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Order Details</legend>
+
+                    <label for="message">What are you looking for?</label><br>
+
+                    <!-- ELEMENT: <textarea> represents a multi-line plain-text editing control -->
+                    <!-- ATTRIBUTES: rows="4" cols="50" sets visual width and height boundaries -->
+                    <textarea id="message" name="message" rows="4" cols="50" required
+                        placeholder="E.g., I would like to inquire about day-old chicks..."></textarea><br><br>
+
+                    <!-- ELEMENT: <button> represents a clickable button -->
+                    <!-- ATTRIBUTE: type="submit" will submit the form data -->
+                    <!-- ATTRIBUTE: value="..." identifies the value submitted -->
+                    <button type="submit" value="Submit">Send Inquiry</button>
+                    <!-- ATTRIBUTE: type="reset" clears all inputs dynamically -->
+                    <button type="reset" value="Reset">Reset Form</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- ============================================== -->
+        <!-- SECTION: ASIDE CONTEXT -->
+        <!-- ============================================== -->
+
+        <!-- ELEMENT: <aside> represents content tangentially related to the document around it -->
+        <aside>
+            <!-- ELEMENT: <h4> represents a fourth-level heading -->
+            <h4>Agriculture Fact</h4>
+
+            <!-- ELEMENT: <abbr> represents an abbreviation or acronym -->
+            <p>The <abbr title="lemupoultry@gmail.com"></abbr>L</abbr> emphasizes strict biosecurity to
+                maintain flock health!</p>
+        </aside>
+
+    </main>
+
+    <!-- ============================================== -->
+    <!-- SECTION: FOOTER -->
+    <!-- ============================================== -->
+
+    <!-- ELEMENT: <footer> represents a footer for its nearest sectioning content -->
+    <footer>
+        <p>Contact Us</p>
+        <p>Email:lemupoultry@gmail.com</p>
+        <p>Phone: +260973227979</p>
+        <p>&copy; 2026 lemu poultry farm. Raising the bar.</p>
+        <p><a href=" #top">Back to top</a></p>
+    </footer>
+</body>
+
+</html>
