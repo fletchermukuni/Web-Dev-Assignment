@@ -56,14 +56,20 @@ Without CSS, the raw structure is just a vertical dump of content cascading sequ
 **1. What Git commands did you use during development?**
 
 - `git init`: Initialized the empty local tracking repository within my project folder.
-- `git add index.html README.md`: Staged my completed HTML and text files into the tracking index.
-- `git commit -m "[message]"`: Committing my staged snapshots of work securely to the history. 
-- `git status` / `git log`: Performing regular checks during the workflow to verify what files were untracked and that commits successfully registered.
+- `git config user.name` / `git config user.email`: Configured my author identity so that commits are properly attributed.
+- `git status`: Checked which files were untracked, staged, or modified at various points during development.
+- `git add .`: Staged all project files (HTML, README, and images) into the tracking index.
+- `git commit -m "[message]"`: Committed my staged snapshots of work securely to the history.
+- `git log --oneline`: Verified that commits were successfully registered and reviewed the commit history.
 - `git branch -M main` & `git remote add origin [url]` & `git push -u origin main`: Pushed my local branch upstream to sync the changes onto my remote GitHub public repo.
 
 **2. How many commits did you make and what was your commit message strategy?**
 
-I aimed for semantic, atomic commits to group tasks safely. I stuck to conventional phrasing logic outlining what was added. For example, my initial structural commits were things like `feat: create initial HTML boilerplate`, followed by `feat: add semantic main sections and navigation`, and `docs: answer reflection questions`. Ultimately, pushing this assignment culminated in several layered commits that explain exactly what was worked on chronologically.
+I made multiple commits throughout the development process. I followed a conventional commit message strategy, using prefixes to categorise each commit clearly:
+- `feat: initial project files` — committed the initial HTML structure, images, and README documentation.
+- `docs: update README with git workflow` — updated this documentation to reflect the actual development process.
+
+This approach ensures every commit message communicates exactly what was changed and why, making the project history easy to follow.
 
 **3. Why is version control important for web development projects?**
 
