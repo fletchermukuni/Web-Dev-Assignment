@@ -5,7 +5,7 @@ This repository contains my submission for the Web Development HTML Assignment. 
 ## Question 1: Website Creation
 **What type of website will you create and what content will it contain?**
 
-I created a Farming and Incubator Business portfolio website ("GreenValley Hatchery"). The content includes an "About Our Farm" section providing background on the agricultural operations, an "Operations" section illustrating our hatching yields via structured data tables, and a "Contact The Hatchery" section featuring a fully functional form to collect buyer inquiries for poultry. This specific structure provides clear logical separation while showcasing multiple HTML elements successfully without requiring CSS or Javascript.
+I created a Farming and Incubator Business portfolio website ("lemu poultry"). The content includes an "About Our Farm" section providing background on the agricultural operations, an "Operations" section illustrating our hatching yields via structured data tables, and a "Contact The Hatchery" section featuring a fully functional form to collect buyer inquiries for poultry. This specific structure provides clear logical separation while showcasing multiple HTML elements successfully without requiring CSS or Javascript.
 
 ## Question 2: HTML Elements
 **1. Which 5 elements did you find most challenging to implement and why?**
